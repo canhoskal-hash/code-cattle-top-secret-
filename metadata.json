@@ -1,0 +1,7 @@
+{
+  "name": "Sudan Cattle Watch: Spatiotemporal AI Dashboard",
+  "description": "An advanced monitoring and predictive analytics platform for tracking cattle movement in South Sudan using a hybrid ConvLSTM and Potential Field machine learning framework.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
